@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez les détails de notre projet d'architecture et design d'intérieur minimaliste.">
+    <title>Détails du Projet | Maison Minimal</title>
+    
+    <!-- Polices Google Fonts (Playfair Display pour le chic, Plus Jakarta Sans pour le moderne) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome pour les icônes simples et élégantes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Liaison du même fichier de style CSS pour garder la charte graphique identique -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- EN-TÊTE / NAVIGATION (Identique à l'accueil pour cohérence) -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span>MAISON</span>MINIMAL
+            </a>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html#accueil" class="nav-link">Accueil</a></li>
+                    <li><a href="index.html#projets" class="nav-link active">Projets</a></li>
+                    <li><a href="index.html#services" class="nav-link">Services</a></li>
+                    <li><a href="index.html#estimation" class="nav-link">Estimation</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="index.html#contact" class="btn btn-outline">Projet d'étude</a>
+                <button class="burger-menu" id="burgerBtn" aria-label="Ouvrir le menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        
+        <!-- SECTION DÉTAILS DU PROJET -->
+        <section class="project-detail-section">
+            <div class="container">
+                <!-- Lien retour avec icône flèche -->
+                <a href="index.html#projets" class="back-link">
+                    <i class="fa-solid fa-arrow-left-long"></i> Retour aux projets
+                </a>
+                
+                <!-- Grille de présentation dynamique -->
+                <div class="project-detail-grid" id="projectDetailGrid">
+                    <!-- Rempli par JavaScript via projects.js -->
+                    <div style="text-align: center; padding: 5rem 0; width: 100%; grid-column: span 2;">
+                        <p style="color: var(--color-text-muted);">Chargement du projet en cours...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIED DE PAGE (Identique à l'accueil) -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand-section">
+                <a href="index.html" class="logo footer-logo">
+                    <span>MAISON</span>MINIMAL
+                </a>
+                <p class="footer-tagline">L'art de sculpter la lumière et l'espace.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+                    <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links-section">
+                <h4 class="footer-heading">Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html#accueil">Accueil</a></li>
+                    <li><a href="index.html#projets">Nos Projets</a></li>
+                    <li><a href="index.html#services">Nos Services</a></li>
+                    <li><a href="index.html#estimation">Simulateur</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4 class="footer-heading">Notre Lettre Mensuelle</h4>
+                <p class="newsletter-text">Inscrivez-vous pour recevoir nos études de cas de design, astuces minimalistes et nouveautés.</p>
+                <form id="newsletterForm" class="newsletter-form">
+                    <div class="newsletter-input-group">
+                        <input type="email" id="newsEmail" class="newsletter-input" placeholder="Votre email" required>
+                        <button type="submit" class="newsletter-btn" aria-label="S'inscrire">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    <span class="newsletter-success" id="newsSuccess">Inscription réussie ! Merci.</span>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright">&copy; 2026 Maison Minimal. Tous droits réservés. Projet étudiant.</p>
+                <div class="legal-links">
+                    <a href="#">Mentions Légales</a>
+                    <a href="#">Politique de Confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts JS (projects.js partagé puis script.js pour le comportement) -->
+    <script src="projects.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

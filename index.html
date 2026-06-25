@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Maison Minimal - Studio d'architecture d'intérieur et design minimaliste. Création d'espaces épurés, esthétiques et fonctionnels.">
+    <title>Maison Minimal | Studio d'Architecture d'Intérieur</title>
+    
+    <!-- Polices Google Fonts (Playfair Display pour le chic, Plus Jakarta Sans pour le moderne) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome pour les icônes simples et élégantes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Liaison du fichier de style CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- EN-TÊTE / NAVIGATION -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span>MAISON</span>MINIMAL
+            </a>
+            
+            <!-- Menu de navigation principal -->
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                    <li><a href="#projets" class="nav-link">Projets</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#estimation" class="nav-link">Estimation</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Bouton CTA Header -->
+            <div class="header-actions">
+                <a href="#contact" class="btn btn-outline">Projet d'étude</a>
+                <!-- Bouton Burger pour Mobile -->
+                <button class="burger-menu" id="burgerBtn" aria-label="Ouvrir le menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        
+        <!-- SECTION HERO (ACCUEIL) -->
+        <section id="accueil" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Studio d'Architecture & Design</span>
+                    <h1 class="hero-title">L'élégance du vide, la beauté du simple</h1>
+                    <p class="hero-description">
+                        Nous concevons des espaces intérieurs minimalistes, chaleureux et durables. 
+                        Chaque projet est une quête d'harmonie entre lumière, matières nobles et fonctionnalité.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projets" class="btn btn-primary">Découvrir nos projets</a>
+                        <a href="#estimation" class="btn btn-secondary">Estimer mon projet</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <!-- Image de fond générée représentant un salon minimaliste -->
+                    <img src="assets/hero.png" alt="Salon au design minimaliste et lumineux" class="hero-image">
+                    <div class="hero-badge">
+                        <span class="badge-number">01</span>
+                        <span class="badge-text">Design Pur & Durable</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION SERVICES -->
+        <section id="services" class="services">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Notre Savoir-Faire</span>
+                    <h2 class="section-title">Des services sur-mesure pour votre intérieur</h2>
+                    <p class="section-description">De la conception sur plan à la réalisation finale, nous vous accompagnons à chaque étape.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-compass-drafting"></i>
+                        </div>
+                        <h3 class="service-title">Architecture d'Intérieur</h3>
+                        <p class="service-text">
+                            Optimisation de l'espace, redistribution des volumes et conception de plans d'aménagement 2D/3D précis et fonctionnels.
+                        </p>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-palette"></i>
+                        </div>
+                        <h3 class="service-title">Design & Mobilier</h3>
+                        <p class="service-text">
+                            Sélection rigoureuse des matériaux, palette chromatique sur-mesure et dessin de mobilier personnalisé en bois noble.
+                        </p>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h3 class="service-title">Clé en main (Suivi)</h3>
+                        <p class="service-text">
+                            Coordination complète des travaux, sélection des artisans partenaires et suivi esthétique minutieux jusqu'à la livraison.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION PORTFOLIO (PROJETS) -->
+        <section id="projets" class="portfolio">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Nos Réalisations</span>
+                    <h2 class="section-title">Espaces Signature</h2>
+                </div>
+
+                <!-- Filtres du Portfolio en JS -->
+                <div class="portfolio-filters">
+                    <button class="filter-btn active" data-filter="all">Tous</button>
+                    <button class="filter-btn" data-filter="residentiel">Résidentiel</button>
+                    <button class="filter-btn" data-filter="commercial">Commercial</button>
+                </div>
+
+                <!-- Grille des projets (Rendue dynamiquement en JavaScript via projects.js) -->
+                <div class="portfolio-grid" id="portfolioGrid"></div>
+            </div>
+        </section>
+
+        <!-- SECTION ESTIMATION INTERACTIVE -->
+        <section id="estimation" class="estimator-section">
+            <div class="container">
+                <div class="estimator-wrapper">
+                    <div class="estimator-info">
+                        <span class="section-subtitle">Outil de Simulation</span>
+                        <h2 class="section-title">Estimez votre futur projet</h2>
+                        <p class="estimator-intro">
+                            Définissez vos besoins en quelques clics et obtenez instantanément une estimation indicative du coût de conception, du délai de réalisation, ainsi qu'une suggestion de palette de couleurs pour votre pièce.
+                        </p>
+                        <div class="estimator-notes">
+                            <div class="note-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Calcul basé sur la surface (m²)</span>
+                            </div>
+                            <div class="note-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Ajusté selon le niveau de complexité du style</span>
+                            </div>
+                            <div class="note-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Inclus : plans 3D et planche de matières</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Widget de calcul JS -->
+                    <div class="estimator-widget">
+                        <form id="estimatorForm" class="estimator-form">
+                            <!-- 1. Type de pièce -->
+                            <div class="form-group">
+                                <label for="roomType" class="form-label">Quelle pièce souhaitez-vous aménager ?</label>
+                                <select id="roomType" class="form-select">
+                                    <option value="salon" data-coef="1.2">Salon / Séjour</option>
+                                    <option value="cuisine" data-coef="1.5">Cuisine Équipée</option>
+                                    <option value="chambre" data-coef="1.0">Suite Parentale / Chambre</option>
+                                    <option value="bureau" data-coef="0.9">Bureau / Espace de travail</option>
+                                    <option value="complet" data-coef="1.8">Maison complète / Loft</option>
+                                </select>
+                            </div>
+
+                            <!-- 2. Surface slider -->
+                            <div class="form-group">
+                                <div class="slider-labels">
+                                    <label for="surfaceRange" class="form-label">Surface approximative</label>
+                                    <span id="surfaceVal" class="slider-value">30 m²</span>
+                                </div>
+                                <input type="range" id="surfaceRange" min="10" max="150" value="30" class="form-slider">
+                            </div>
+
+                            <!-- 3. Choix du style -->
+                            <div class="form-group">
+                                <label class="form-label">Quel style vous inspire le plus ?</label>
+                                <div class="style-options-grid">
+                                    <!-- Option Japandi -->
+                                    <label class="style-option-card">
+                                        <input type="radio" name="styleChoice" value="japandi" data-coef="1.1" checked>
+                                        <div class="style-option-content">
+                                            <span class="style-name">Japandi</span>
+                                            <span class="style-desc">Bois clair & lin</span>
+                                        </div>
+                                    </label>
+                                    <!-- Option Chic -->
+                                    <label class="style-option-card">
+                                        <input type="radio" name="styleChoice" value="chic" data-coef="1.3">
+                                        <div class="style-option-content">
+                                            <span class="style-name">Chic Pur</span>
+                                            <span class="style-desc">Lignes fines & marbre</span>
+                                        </div>
+                                    </label>
+                                    <!-- Option Brut -->
+                                    <label class="style-option-card">
+                                        <input type="radio" name="styleChoice" value="brut" data-coef="1.2">
+                                        <div class="style-option-content">
+                                            <span class="style-name">Brutalist</span>
+                                            <span class="style-desc">Béton, métal & verre</span>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+                        </form>
+
+                        <!-- Résultats dynamiques du calcul -->
+                        <div class="estimator-results">
+                            <h4 class="results-title">Votre Simulation</h4>
+                            
+                            <div class="results-grid">
+                                <div class="result-card">
+                                    <span class="result-label">Budget Design (est.)</span>
+                                    <span class="result-value" id="resBudget">1 188 000 FCFA</span>
+                                </div>
+                                <div class="result-card">
+                                    <span class="result-label">Délai d'étude</span>
+                                    <span class="result-value" id="resDuree">3 semaines</span>
+                                </div>
+                            </div>
+
+                            <!-- Suggestion de palette de couleurs -->
+                            <div class="palette-suggestion">
+                                <span class="result-label">Palette recommandée :</span>
+                                <div class="palette-colors" id="resPalette">
+                                    <!-- Inséré par JS -->
+                                    <div class="color-dot" style="background-color: #f5ebe6;" title="Crème Lin"></div>
+                                    <div class="color-dot" style="background-color: #d5bdaf;" title="Chêne Clair"></div>
+                                    <div class="color-dot" style="background-color: #2f3e46;" title="Vert Sauge"></div>
+                                    <div class="color-dot" style="background-color: #1a1a1a;" title="Anthracite"></div>
+                                </div>
+                            </div>
+                            <p class="estimator-disclaimer">*Estimation honoraires d'étude technique & design, hors travaux de chantier.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION PROCESSUS (NOTRE METHODE) -->
+        <section class="process-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Méthodologie</span>
+                    <h2 class="section-title">Comment nous travaillons</h2>
+                    <p class="section-description">Notre processus rigoureux en 4 étapes pour mener votre projet à la perfection.</p>
+                </div>
+
+                <div class="process-steps">
+                    <!-- Étape 1 -->
+                    <div class="process-step-item">
+                        <div class="step-num">01</div>
+                        <div class="step-content">
+                            <h3 class="step-title">La Consultation</h3>
+                            <p class="step-text">Rencontre sur place ou à distance pour comprendre vos besoins, analyser les contraintes spatiales et définir votre cahier des charges.</p>
+                        </div>
+                    </div>
+
+                    <!-- Étape 2 -->
+                    <div class="process-step-item">
+                        <div class="step-num">02</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Le Concept Spatial</h3>
+                            <p class="step-text">Élaboration d'une planche d'ambiance (moodboard), esquisses préliminaires, choix des matériaux clés et modélisation en 3D.</p>
+                        </div>
+                    </div>
+
+                    <!-- Étape 3 -->
+                    <div class="process-step-item">
+                        <div class="step-num">03</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Les Plans Détaillés</h3>
+                            <p class="step-text">Dessins techniques complets (plans de coupe, plomberie, électricité, calepinage de carrelage) pour permettre aux artisans de chiffrer précisément.</p>
+                        </div>
+                    </div>
+
+                    <!-- Étape 4 -->
+                    <div class="process-step-item">
+                        <div class="step-num">04</div>
+                        <div class="step-content">
+                            <h3 class="step-title">La Réalisation</h3>
+                            <p class="step-text">Accompagnement esthétique lors des réunions de chantier et assistance pour la mise en place finale de la décoration et du mobilier.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION CONTACT -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <!-- Infos de contact -->
+                    <div class="contact-info-panel">
+                        <span class="section-subtitle">Parlons de vous</span>
+                        <h2 class="section-title">Commencez votre projet</h2>
+                        <p class="contact-intro">
+                            Prêt à transformer votre espace ? Remplissez ce formulaire et nous planifierons un premier échange gratuit de 30 minutes.
+                        </p>
+                        
+                        <div class="contact-details">
+                            <div class="detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="detail-text">
+                                    <span class="detail-label">Email</span>
+                                    <a href="mailto:contact@maisonminimal.cm" class="detail-link">contact@maisonminimal.cm</a>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="detail-text">
+                                    <span class="detail-label">Téléphone</span>
+                                    <a href="tel:+237699001122" class="detail-link">+237 699 00 11 22</a>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="detail-text">
+                                    <span class="detail-label">Studio</span>
+                                    <span class="detail-value">Boulevard de la Liberté, Akwa, Douala, Cameroun</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Heures d'ouverture -->
+                        <div class="opening-hours">
+                            <h4 class="hours-title">Heures d'ouverture</h4>
+                            <p>Lundi — Vendredi : 9:00 - 18:30</p>
+                            <p>Samedi (sur rendez-vous uniquement) : 10:00 - 14:00</p>
+                        </div>
+                    </div>
+
+                    <!-- Formulaire de contact -->
+                    <div class="contact-form-panel">
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group half">
+                                    <label for="clientName" class="form-label">Votre nom <span class="required">*</span></label>
+                                    <input type="text" id="clientName" class="form-input" placeholder="Ex: Jean Dupont" required>
+                                    <span class="error-msg" id="nameError">Veuillez entrer votre nom.</span>
+                                </div>
+                                <div class="form-group half">
+                                    <label for="clientEmail" class="form-label">Votre email <span class="required">*</span></label>
+                                    <input type="email" id="clientEmail" class="form-input" placeholder="Ex: jean.dupont@gmail.com" required>
+                                    <span class="error-msg" id="emailError">Veuillez entrer un email valide.</span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="projectType" class="form-label">Nature du projet</label>
+                                <select id="projectType" class="form-select">
+                                    <option value="residentiel">Rénovation Résidentielle</option>
+                                    <option value="commercial">Aménagement Commercial (Boutique, Bureau)</option>
+                                    <option value="meuble">Conception de Mobilier Sur-Mesure</option>
+                                    <option value="conseil">Conseil Couleurs / Matières simple</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="clientMessage" class="form-label">Dites-nous en plus sur votre projet <span class="required">*</span></label>
+                                <textarea id="clientMessage" rows="5" class="form-textarea" placeholder="Décrivez votre espace actuel, vos idées de style, votre budget estimé..." required></textarea>
+                                <span class="error-msg" id="messageError">Veuillez rédiger un court message.</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">
+                                Envoyer ma demande <i class="fa-solid fa-paper-plane icon-right"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIED DE PAGE (FOOTER) -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand-section">
+                <a href="#" class="logo footer-logo">
+                    <span>MAISON</span>MINIMAL
+                </a>
+                <p class="footer-tagline">L'art de sculpter la lumière et l'espace.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+                    <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <!-- Liens de navigation du footer -->
+            <div class="footer-links-section">
+                <h4 class="footer-heading">Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#projets">Nos Projets</a></li>
+                    <li><a href="#services">Nos Services</a></li>
+                    <li><a href="#estimation">Simulateur</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Formulaire Newsletter -->
+            <div class="footer-newsletter">
+                <h4 class="footer-heading">Notre Lettre Mensuelle</h4>
+                <p class="newsletter-text">Inscrivez-vous pour recevoir nos études de cas de design, astuces minimalistes et nouveautés.</p>
+                <form id="newsletterForm" class="newsletter-form">
+                    <div class="newsletter-input-group">
+                        <input type="email" id="newsEmail" class="newsletter-input" placeholder="Votre email" required>
+                        <button type="submit" class="newsletter-btn" aria-label="S'inscrire">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    <span class="newsletter-success" id="newsSuccess">Inscription réussie ! Merci.</span>
+                </form>
+            </div>
+        </div>
+
+        <!-- Copyrights bas de page -->
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright">&copy; 2026 Maison Minimal. Tous droits réservés. Projet étudiant.</p>
+                <div class="legal-links">
+                    <a href="#">Mentions Légales</a>
+                    <a href="#">Politique de Confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERFACE MODAL POUR LES PROJETS -->
+    <div id="projectModal" class="modal" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalCloseBtn" aria-label="Fermer la fenêtre"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body">
+                <div class="modal-image-wrapper">
+                    <img id="modalImg" src="" alt="Projet">
+                </div>
+                <div class="modal-info">
+                    <span id="modalTag" class="project-tag">Catégorie</span>
+                    <h3 id="modalName" class="project-name">Nom du projet</h3>
+                    <p id="modalDesc" class="project-description-long">Description détaillée du projet...</p>
+                    
+                    <div class="modal-details-list">
+                        <div class="modal-detail-item">
+                            <span class="detail-label">Localisation :</span>
+                            <span id="modalLoc" class="detail-value">Douala, Cameroun</span>
+                        </div>
+                        <div class="modal-detail-item">
+                            <span class="detail-label">Matériaux principaux :</span>
+                            <span id="modalMat" class="detail-value">Chêne, micro-ciment, laiton</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL DE SUCCÈS POUR LE FORMULAIRE DE CONTACT -->
+    <div id="successModal" class="modal success-modal" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content success-content">
+            <div class="success-icon">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h3>Message Envoyé !</h3>
+            <p>Merci pour votre demande. Un designer de notre équipe va étudier votre projet et vous recontacter d'ici 24 à 48 heures ouvrées.</p>
+            <button class="btn btn-primary" id="successCloseBtn">Fermer</button>
+        </div>
+    </div>
+
+    <!-- Liaison des fichiers JavaScript -->
+    <script src="projects.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
